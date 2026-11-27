@@ -69,9 +69,9 @@ athelie-leiloes-front/src/
 ├── App.tsx            splash e rotas
 ├── constants.ts       rotas, papéis, estados e eventos (espelho da API)
 ├── types.ts           tipos das respostas da API
-├── pages/             uma página por rota (vitrine, sala, painel, carteira, arremates, comprovante, auditoria, login, cadastro, 404)
-│                      as telas grandes viram pasta: index.tsx é a página, os outros arquivos são as partes dela
-│                      (ex.: lot-room/bid-area.tsx, auctioneer-panel/new-lot-form.tsx, showcase/lot-card.tsx)
+├── pages/             uma pasta por rota (vitrine, sala, painel, carteira, arremates, comprovante, auditoria, login, cadastro, 404)
+│                      index.tsx só compõe a página; as peças ficam em components/ e os hooks e helpers da página ficam ao lado do index
+│                      (ex.: lot-room/components/bid-area.tsx, auctioneer-panel/components/new-lot-form.tsx, showcase/use-showcase-lots.ts)
 ├── components/        peças reaproveitadas (cabeçalho em app-header/, obra, status do lote, formulários, filtros em tela cheia, proteção por papel)
 │   └── ui/            componentes do shadcn/ui
 ├── hooks/

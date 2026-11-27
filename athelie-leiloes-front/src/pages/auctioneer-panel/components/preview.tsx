@@ -1,7 +1,7 @@
 import { LotStatus } from '@/constants';
-import { LotCard } from '@/pages/showcase/lot-card';
+import { LotCard } from '@/pages/showcase/components/lot-card';
 import type { LotSummary, MetArtwork } from '@/types';
-import { lotWindow, type Schedule } from './lot-window';
+import { lotWindow, type Schedule } from '../lot-window';
 
 const PREVIEW_ID = 'preview';
 

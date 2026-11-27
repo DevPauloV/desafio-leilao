@@ -6,7 +6,7 @@ import { dayKey, formatDayHeader, formatShortDate, formatTime } from '@/lib/time
 import type { WalletEntry } from '@/types';
 import { EntryAmount } from './entry-amount';
 import { EntryTitle } from './entry-title';
-import { ENTRY_VIEW } from './entry-view';
+import { ENTRY_VIEW } from '../entry-view';
 
 type Day = { key: string; header: string; entries: WalletEntry[] };
 

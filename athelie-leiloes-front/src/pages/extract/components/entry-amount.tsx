@@ -1,7 +1,7 @@
 import { cn } from 'cn';
 import { formatMoney } from '@/lib/money';
 import type { WalletEntry } from '@/types';
-import { ENTRY_VIEW } from './entry-view';
+import { ENTRY_VIEW } from '../entry-view';
 
 export function EntryAmount({ entry }: { entry: WalletEntry }) {
   const view = ENTRY_VIEW[entry.type];

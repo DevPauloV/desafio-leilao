@@ -10,10 +10,10 @@ import { usePageData } from '@/hooks/use-page-data';
 import { useServerNow } from '@/hooks/use-server-now';
 import { useSocketEvent } from '@/hooks/use-socket-event';
 import type { MyBidItem } from '@/types';
-import { BidCard } from './bid-card';
+import { BidCard } from './components/bid-card';
 import { FILTERS, Filter, STATUS, URGENCY, isFilter } from './bid-labels';
 import { GRID } from './bid-layout';
-import { BidListSkeleton } from './bid-list-skeleton';
+import { BidListSkeleton } from './components/bid-list-skeleton';
 
 export function MyBidsPage() {
   const { data, error, reload } = usePageData<{ items: MyBidItem[] }>('/api/me/bids');

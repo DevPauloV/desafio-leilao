@@ -4,7 +4,7 @@ import { LotStatus } from '@/constants';
 import type { MyLot } from '@/types';
 import { LotActions } from './lot-actions';
 import { LotTitle } from './lot-title';
-import { describe } from './my-lot-view';
+import { describe } from '../my-lot-view';
 import { MyLotsHeader } from './my-lots-header';
 import { StatusBadge } from './status-badge';
 

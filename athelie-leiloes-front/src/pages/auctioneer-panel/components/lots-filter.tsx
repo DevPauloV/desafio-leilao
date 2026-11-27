@@ -1,7 +1,7 @@
 import { FiltersScreen } from '@/components/filters-screen';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import type { MyLot } from '@/types';
-import { ALL_STATUSES, STATUS_OPTIONS, isStatusFilter, type StatusFilter } from './lot-filter';
+import { ALL_STATUSES, STATUS_OPTIONS, isStatusFilter, type StatusFilter } from '../lot-filter';
 import { SearchField } from './search-field';
 import { StatusRadios } from './status-radios';
 

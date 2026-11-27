@@ -8,7 +8,7 @@ import { NAME_MAX_LENGTH, NAME_MIN_LENGTH, PASSWORD_MIN_LENGTH, ROLE_LABELS, ROU
 import { useSubmit } from '@/hooks/use-submit';
 import { homeFor, register, useAuth } from '@/lib/auth';
 import { Step } from './step';
-import { Steps } from './steps';
+import { Steps } from './components/steps';
 
 const ROLE_OPTIONS = [
   {

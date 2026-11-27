@@ -1,5 +1,5 @@
 import { Bone } from '@/components/skeleton';
-import { CARD_COLUMNS, GRID } from './bid-layout';
+import { CARD_COLUMNS, GRID } from '../bid-layout';
 
 const SKELETON_CARDS = 4;
 

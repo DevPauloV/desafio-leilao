@@ -15,7 +15,7 @@ import { BidArea } from './bid-area';
 import { BidHistory } from './bid-history';
 import { Clock } from './clock';
 import { PositionBanner } from './position-banner';
-import { priceLabel } from './price-label';
+import { priceLabel } from '../price-label';
 import { TimeBar } from './time-bar';
 
 /** Folga para a API já ter o novo status quando a sala relê no início/fim. */

@@ -4,7 +4,7 @@ import { FacetIndex } from './facet-index';
 import { FilterGroup } from './filter-group';
 import { PeriodFilter } from './period-filter';
 import { PriceFilter } from './price-filter';
-import type { Filters, ShowcaseTab } from './tabs';
+import type { Filters, ShowcaseTab } from '../tabs';
 
 type FiltersProps = {
   tab: ShowcaseTab;

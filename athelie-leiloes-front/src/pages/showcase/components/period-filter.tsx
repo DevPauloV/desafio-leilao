@@ -1,6 +1,6 @@
 import { useId } from 'react';
 import { LotPeriod } from '@/constants';
-import type { ShowcaseTab } from './tabs';
+import type { ShowcaseTab } from '../tabs';
 
 export function PeriodFilter({ tab, value, onChange }: { tab: ShowcaseTab; value: LotPeriod | null; onChange: (period: LotPeriod | null) => void }) {
   const name = useId();

@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { cn } from 'cn';
 import { LOCALE } from '@/constants';
 import { formatMoneyInput, parseMoney } from '@/lib/money';
-import type { Filters } from './tabs';
+import type { Filters } from '../tabs';
 
 /** Faixas pensadas para os valores dos lotes do seed (R$ 400 a R$ 3.350). */
 const PRICE_PRESETS = [

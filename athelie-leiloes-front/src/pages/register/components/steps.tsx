@@ -1,6 +1,6 @@
 import { cn } from 'cn';
 import { CheckIcon } from 'lucide-react';
-import type { Step } from './step';
+import type { Step } from '../step';
 
 const STEPS = ['Perfil', 'Seus dados'] as const;
 

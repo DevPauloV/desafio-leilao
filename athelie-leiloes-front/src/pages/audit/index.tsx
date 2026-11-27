@@ -13,7 +13,7 @@ import { useCrumbLot } from '@/hooks/use-crumb-lot';
 import { assetUrl } from '@/lib/api';
 import { formatMoney } from '@/lib/money';
 import { formatDateTimeSeconds } from '@/lib/time';
-import { AuditSkeleton } from './audit-skeleton';
+import { AuditSkeleton } from './components/audit-skeleton';
 import { useAudit } from './use-audit';
 
 const PROBLEM_TEXT: Record<AuditProblem, (seq: number) => string> = {

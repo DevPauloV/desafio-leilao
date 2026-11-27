@@ -4,7 +4,7 @@ import { ShieldCheckIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { LotStatus, auditPath, lotPath } from '@/constants';
 import type { MyLot } from '@/types';
-import { canCancel } from './my-lot-view';
+import { canCancel } from '../my-lot-view';
 
 export function LotActions({ lot, onCancel, className }: { lot: MyLot; onCancel: (lot: MyLot) => void; className?: string }) {
   return (

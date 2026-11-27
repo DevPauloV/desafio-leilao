@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { DEMO_PASSWORD, ROUTES } from '@/constants';
 import { useSubmit } from '@/hooks/use-submit';
 import { homeFor, login, useAuth } from '@/lib/auth';
-import { DemoAccounts } from './demo-accounts';
+import { DemoAccounts } from './components/demo-accounts';
 
 export function LoginPage() {
   const { user } = useAuth();

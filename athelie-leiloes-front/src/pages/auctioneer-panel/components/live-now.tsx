@@ -3,7 +3,7 @@ import { cn } from 'cn';
 import { useMediaQuery } from '@/hooks/use-media-query';
 import type { MyLot } from '@/types';
 import { LiveLot } from './live-lot';
-import { LIVE_SORT_OPTIONS, LiveSort, sortLive } from './live-sort';
+import { LIVE_SORT_OPTIONS, LiveSort, sortLive } from '../live-sort';
 
 /** Quantos lotes ao vivo aparecem antes do "ver os outros": uma coluna só no celular, então menos. */
 const VISIBLE_LIVE = 4;

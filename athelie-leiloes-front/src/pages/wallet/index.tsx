@@ -3,9 +3,9 @@ import { ErrorWall } from '@/components/error-wall';
 import { PageTitle } from '@/components/page-title';
 import { ROLE_LABELS, Role } from '@/constants';
 import { loadWallet, useWallet } from '@/lib/wallet';
-import { Balances } from './balances';
-import { BalancesSkeleton } from './balances-skeleton';
-import { DepositForm } from './deposit-form';
+import { Balances } from './components/balances';
+import { BalancesSkeleton } from './components/balances-skeleton';
+import { DepositForm } from './components/deposit-form';
 
 export function WalletPage() {
   const { wallet, error } = useWallet();

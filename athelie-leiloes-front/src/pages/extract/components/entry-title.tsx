@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 import { lotPath } from '@/constants';
 import type { WalletEntry } from '@/types';
-import { DEPOSIT_TITLE } from './entry-view';
+import { DEPOSIT_TITLE } from '../entry-view';
 
 export function EntryTitle({ entry }: { entry: WalletEntry }) {
   if (!entry.lotId) return <span className="truncate font-semibold">{DEPOSIT_TITLE}</span>;

@@ -14,7 +14,7 @@ import { MINUTE_MS, formatShortDate, toDateTimeLocal } from '@/lib/time';
 import type { CreateLotInput, MetArtwork } from '@/types';
 import { Choice } from './choice';
 import { Choices } from './choices';
-import { lotWindow, type Schedule } from './lot-window';
+import { lotWindow, type Schedule } from '../lot-window';
 import { Preview } from './preview';
 
 const DAY_MS = 24 * 60 * MINUTE_MS;

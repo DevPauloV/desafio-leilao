@@ -10,8 +10,8 @@ import { assetUrl } from '@/lib/api';
 import { copyText } from '@/lib/clipboard';
 import { formatMoney } from '@/lib/money';
 import type { MyBidItem } from '@/types';
-import { STATUS, currentLabel, deadline } from './bid-labels';
-import { CARD_COLUMNS } from './bid-layout';
+import { STATUS, currentLabel, deadline } from '../bid-labels';
+import { CARD_COLUMNS } from '../bid-layout';
 
 async function copyReceiptLink(code: string) {
   const link = `${window.location.origin}${receiptPath(code)}`;

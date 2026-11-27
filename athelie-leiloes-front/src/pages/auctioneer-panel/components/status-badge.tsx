@@ -2,7 +2,7 @@ import { cn } from 'cn';
 import { Badge } from '@/components/ui/badge';
 import { LotStatus } from '@/constants';
 import type { MyLot } from '@/types';
-import type { LotView } from './my-lot-view';
+import type { LotView } from '../my-lot-view';
 
 export function StatusBadge({ lot, view }: { lot: MyLot; view: LotView }) {
   return (

@@ -1,5 +1,5 @@
 import { XIcon } from 'lucide-react';
-import type { ActiveFilter } from './tabs';
+import type { ActiveFilter } from '../tabs';
 
 export function FilterChip({ filter, onRemove }: { filter: ActiveFilter; onRemove: () => void }) {
   return (

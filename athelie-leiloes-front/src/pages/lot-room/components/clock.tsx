@@ -3,7 +3,7 @@ import { LotStatus } from '@/constants';
 import { isClosing } from '@/lib/lot-room';
 import { formatCountdown, formatShortDate } from '@/lib/time';
 import type { LotDetail } from '@/types';
-import { priceLabel } from './price-label';
+import { priceLabel } from '../price-label';
 
 export function Clock({ lot, now }: { lot: LotDetail; now: number }) {
   let label: string;

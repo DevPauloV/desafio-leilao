@@ -1,5 +1,5 @@
 import { useId } from 'react';
-import { STATUS_OPTIONS, type StatusFilter } from './lot-filter';
+import { STATUS_OPTIONS, type StatusFilter } from '../lot-filter';
 
 export function StatusRadios({
   status,

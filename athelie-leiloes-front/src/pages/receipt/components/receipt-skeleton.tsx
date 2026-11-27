@@ -1,5 +1,5 @@
 import { Bone } from '@/components/skeleton';
-import { eyebrow } from './eyebrow';
+import { eyebrow } from '../eyebrow';
 
 const RECEIPT_FIELDS = [
   { label: 'Vencedor', bone: 'w-28' },

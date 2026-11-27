@@ -7,11 +7,11 @@ import { PageTitle } from '@/components/page-title';
 import { Button } from '@/components/ui/button';
 import { EntryPeriod, type EntryFilter, ROLE_LABELS, ROUTES, Role } from '@/constants';
 import { loadWallet, useWallet } from '@/lib/wallet';
-import { EntriesList } from './entries-list';
-import { EntriesSkeleton } from './entries-skeleton';
+import { EntriesList } from './components/entries-list';
+import { EntriesSkeleton } from './components/entries-skeleton';
 import { DEFAULT_FILTER, DEFAULT_PERIOD } from './entry-view';
-import { ExtractFilters } from './extract-filters';
-import { ExtractSummary } from './extract-summary';
+import { ExtractFilters } from './components/extract-filters';
+import { ExtractSummary } from './components/extract-summary';
 import { useEntries } from './use-entries';
 
 export function ExtractPage() {

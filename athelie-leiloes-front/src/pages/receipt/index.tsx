@@ -14,7 +14,7 @@ import { formatMoney } from '@/lib/money';
 import { formatLongDate } from '@/lib/time';
 import type { ReceiptView } from '@/types';
 import { eyebrow } from './eyebrow';
-import { ReceiptSkeleton } from './receipt-skeleton';
+import { ReceiptSkeleton } from './components/receipt-skeleton';
 
 export function ReceiptPage() {
   const { code = '' } = useParams();

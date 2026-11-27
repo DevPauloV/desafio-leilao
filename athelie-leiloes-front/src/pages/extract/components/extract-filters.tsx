@@ -10,7 +10,7 @@ import {
   isEntryFilter,
   isEntryPeriod,
   labelOf,
-} from './entry-view';
+} from '../entry-view';
 import { RadioOptions } from './radio-options';
 
 type Props = {

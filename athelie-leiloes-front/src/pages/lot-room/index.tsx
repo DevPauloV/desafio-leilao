@@ -3,8 +3,8 @@ import { ErrorWall } from '@/components/error-wall';
 import { ROUTES } from '@/constants';
 import { useCrumbLot } from '@/hooks/use-crumb-lot';
 import { useLotRoom } from '@/hooks/use-lot-room';
-import { Room } from './room';
-import { RoomSkeleton } from './room-skeleton';
+import { Room } from './components/room';
+import { RoomSkeleton } from './components/room-skeleton';
 
 export function LotRoomPage() {
   const { id = '' } = useParams();
